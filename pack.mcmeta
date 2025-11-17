@@ -1,0 +1,25 @@
+{
+  "pack": {
+    "pack_format": 46,
+    "supported_formats": {
+      "min_inclusive": 44,
+      "max_inclusive": 80
+    },
+    "min_format": 44,
+    "max_format": 80,
+    "description": "Rescale every resource pack"
+  },
+"overlays": {
+    "entries": [
+      {
+        "directory": "1_21_5",
+        "formats": {
+          "min_inclusive": 47,
+          "max_inclusive": 69
+        },
+	"min_format": 47,
+	"max_format": 69
+      }
+    ]
+  }
+}
